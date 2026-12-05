@@ -1,5 +1,5 @@
 {% set name = "citeproc-py" %}
-{% set version = "0.12.1" %}
+{% set version = "0.13.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/citeproc_py-{{ version }}.tar.gz
-  sha256: 497c626a79e738cceb06e6144d216d120814649d7d01c157fbdbe837149f4599
+  sha256: f89bcb7366f63d3eebcab66667be81be75d62b6e6e050e585040fe39da7e2a97
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
